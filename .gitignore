@@ -5,3 +5,7 @@ releases/
 icons/
 
 
+.venv/
+build/
+dist/
+__pycache__/

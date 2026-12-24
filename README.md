@@ -72,6 +72,17 @@ LineageOS-{version}-{date}-{variant}/
 
 ---
 
+## Building the EXE
+
+`build.bat` creates a standalone `dist\LineageOSDownloader.exe` with [PyInstaller](https://pyinstaller.org). The result does not need Python or .NET on the user's PC.
+
+1. Install Python 3.13 (64-bit) from [python.org](https://www.python.org/downloads/).
+2. Run `build.bat`. It installs the pinned versions from `requirements-build.txt` into a local `.venv` folder.
+
+Building the same source twice with the same Python version gives an identical file, so anyone can compare the SHA-256 of a release with their own build.
+
+---
+
 ## Logs
 
 All actions and errors are logged in `lineageos_downloader.log` (created in the same directory as the EXE) for easy troubleshooting.
